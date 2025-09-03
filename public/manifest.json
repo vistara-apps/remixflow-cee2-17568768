@@ -1,0 +1,14 @@
+{
+  "name": "RemixFlow",
+  "description": "RemixFlow is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://cee28ba0-8984-46f0-a9f7-7a31d3be8fb8.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "RemixFlow",
+      "description": "RemixFlow is a Base Mini App built with Zara.",
+      "url": "https://cee28ba0-8984-46f0-a9f7-7a31d3be8fb8.vistara.dev",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
