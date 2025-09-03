@@ -1,21 +1,109 @@
-    @tailwind base;
-    @tailwind components;
-    @tailwind utilities;
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-    :root {
-      --bg: hsl(240 5% 95%);
-      --accent: hsl(30 90% 55%);
-      --primary: hsl(240 80% 50%);
-      --surface: hsl(0 0% 100%);
-      --radius-lg: 12px;
-      --radius-md: 8px;
-      --radius-sm: 4px;
-      --shadow-card: 0 1px 3px 0px hsla(0, 0%, 0%, 0.06), 0 1px 2px -1px hsla(0, 0%, 0%, 0.06);
-      --shadow-modal: 0 20px 25px -5px hsla(0, 0%, 0%, 0.1), 0 8px 10px -6px hsla(0, 0%, 0%, 0.1);
-      --spacing-lg: 24px;
-      --spacing-md: 16px;
-      --spacing-sm: 8px;
-      --spacing-xl: 32px;
-      --spacing-xs: 4px;
-    }
+:root {
+  /* Colors */
+  --bg: hsl(240 5% 95%);
+  --accent: hsl(30 90% 55%);
+  --primary: hsl(240 80% 50%);
+  --surface: hsl(0 0% 100%);
   
+  /* Radius */
+  --radius-lg: 12px;
+  --radius-md: 8px;
+  --radius-sm: 4px;
+  
+  /* Shadows */
+  --shadow-card: 0 1px 3px 0px hsla(0, 0%, 0%, 0.06), 0 1px 2px -1px hsla(0, 0%, 0%, 0.06);
+  --shadow-modal: 0 20px 25px -5px hsla(0, 0%, 0%, 0.1), 0 8px 10px -6px hsla(0, 0%, 0%, 0.1);
+  
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  
+  /* Typography */
+  --body: text-base font-normal leading-6;
+  --display: text-5xl font-bold;
+  --heading: text-2xl font-semibold;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: hsl(240 10% 10%);
+    --surface: hsl(240 10% 15%);
+    --primary: hsl(240 80% 60%);
+    --accent: hsl(30 90% 60%);
+  }
+}
+
+body {
+  background-color: var(--bg);
+  color: hsl(0 0% 10%);
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    color: hsl(0 0% 90%);
+  }
+}
+
+/* Grid */
+.container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1536px;
+  }
+}
+
+/* Motion */
+.ease-out {
+  transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+}
+
+.duration-base {
+  transition-duration: 200ms;
+}
+
+.duration-fast {
+  transition-duration: 100ms;
+}
+
+.duration-slow {
+  transition-duration: 400ms;
+}
+
