@@ -10,14 +10,14 @@
     "subtitle": "Built with Zara",
     "description": "RemixFlow is a Base Mini App built with Zara.",
     "iconUrl": "https://0co.to/images/zara-2.png",
-    "homeUrl": "https://cee28ba0-8984-46f0-a9f7-7a31d3be8fb8.vistara.dev",
-    "splashImageUrl": "https://dummyimage.com/200x200/0a0b0d/ffffff.png&text=Splash",
+    "homeUrl": "https://cee28ba0898446f0a9f77a31d3be8fb8-3gxx-h76nges5b-vistara.vercel.app",
+    "splashImageUrl": "https://cee28ba0898446f0a9f77a31d3be8fb8-3gxx-h76nges5b-vistara.vercel.app/splash.png",
     "splashBackgroundColor": "#000000",
-    "heroImageUrl": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Hero",
+    "heroImageUrl": "https://cee28ba0898446f0a9f77a31d3be8fb8-3gxx-h76nges5b-vistara.vercel.app/image.png",
     "tagline": "RemixFlow",
     "screenshotUrls": [
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot1",
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot2"
+      "https://cee28ba0898446f0a9f77a31d3be8fb8-3gxx-h76nges5b-vistara.vercel.app/screenshot.png",
+      "https://cee28ba0898446f0a9f77a31d3be8fb8-3gxx-h76nges5b-vistara.vercel.app/screenshot.png"
     ],
     "primaryCategory": "social",
     "tags": [
@@ -25,6 +25,6 @@
       "miniapp",
       "onchainkit"
     ],
-    "webhookUrl": "https://cee28ba0-8984-46f0-a9f7-7a31d3be8fb8.vistara.dev/api/webhook"
+    "webhookUrl": "https://cee28ba0898446f0a9f77a31d3be8fb8-3gxx-h76nges5b-vistara.vercel.app/api/webhook"
   }
 }
