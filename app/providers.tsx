@@ -1,40 +1,33 @@
-    'use client';
+'use client';
 
-    import { OnchainKitProvider } from '@coinbase/onchainkit';
-    import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-    import { WagmiProvider } from 'wagmi';
-    import { base } from 'viem/chains';
-    import { createConfig, http } from 'viem';
-    import { type ReactNode, useState } from 'react';
+import { ReactNode } from 'react';
+import { WagmiProvider, createConfig, http } from 'wagmi';
+import { base } from 'wagmi/chains';
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { ConnectKitProvider, getDefaultConfig } from 'connectkit';
 
-    const config = createConfig({
-      chains: [base],
-      transports: {
-        [base.id]: http(),
-      },
-    });
+const config = createConfig(
+  getDefaultConfig({
+    appName: 'RemixFlow',
+    walletConnectProjectId: process.env.NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID || '',
+    chains: [base],
+    transports: {
+      [base.id]: http(),
+    },
+  })
+);
 
-    export function Providers(props: { children: ReactNode }) {
-      const [queryClient] = useState(() => new QueryClient());
+const queryClient = new QueryClient();
 
-      return (
-        <WagmiProvider config={config}>
-          <QueryClientProvider client={queryClient}>
-            <OnchainKitProvider
-              apiKey={process.env.NEXT_PUBLIC_ONCHAINKIT_API_KEY}
-              chain={base}
-              config={{
-                appearance: {
-                  mode: 'dark',
-                  theme: 'default',
-                  name: 'RemixFlow',
-                },
-              }}
-            >
-              {props.children}
-            </OnchainKitProvider>
-          </QueryClientProvider>
-        </WagmiProvider>
-      );
-    }
-  
+export function Providers({ children }: { children: ReactNode }) {
+  return (
+    <WagmiProvider config={config}>
+      <QueryClientProvider client={queryClient}>
+        <ConnectKitProvider>
+          {children}
+        </ConnectKitProvider>
+      </QueryClientProvider>
+    </WagmiProvider>
+  );
+}
+
